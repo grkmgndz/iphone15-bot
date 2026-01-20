@@ -36,8 +36,9 @@ async function checkPrice() {
   }
 }
 
-// 30 dakikada bir
-cron.schedule("*/30 * * * *", checkPrice);
+// 15 dakikada bir
+cron.schedule("*/15 * * * *", checkPrice);
 
 // başlangıç mesajı
 sendTelegram("🤖 iPhone 15 fiyat takip botu Railway'de çalışıyor");
+
