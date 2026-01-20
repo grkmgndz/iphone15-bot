@@ -1,0 +1,13 @@
+{
+  "name": "iphone15-bot",
+  "version": "1.0.0",
+  "main": "iphone15.js",
+  "scripts": {
+    "start": "node iphone15.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
