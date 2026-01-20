@@ -2,9 +2,9 @@ const axios = require("axios");
 const cheerio = require("cheerio");
 const cron = require("node-cron");
 
-const BOT_TOKEN = process.env.8218021274:AAGs96jcp5Lv-iNr46C0dFMFVi3YL8quyvM;
-const CHAT_ID = process.env.5852441809;
-const TARGET_PRICE = Number(process.env.47000);
+const BOT_TOKEN = process.env.BOT_TOKEN;
+const CHAT_ID = process.env.CHAT_ID;
+const TARGET_PRICE = Number(process.env.TARGET_PRICE);
 
 const URL = "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-15-fiyati,1745758198.html";
 
@@ -12,8 +12,8 @@ let notified = false;
 
 async function sendTelegram(msg) {
   await axios.get(
-    `https://api.telegram.org/bot${8218021274:AAGs96jcp5Lv-iNr46C0dFMFVi3YL8quyvM}/sendMessage`,
-    { params: { chat_id: 5852441809, text: msg } }
+    `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`,
+    { params: { chat_id: CHAT_ID, text: msg } }
   );
 }
 
